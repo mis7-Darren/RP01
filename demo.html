@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>愛愛院子系統模板 — 示範頁</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, "Microsoft JhengHei", sans-serif;
+      background: #f0f4f8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 24px rgba(0,0,0,.1);
+      padding: 48px 56px;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 99px;
+      margin-bottom: 20px;
+      letter-spacing: .5px;
+    }
+    h1 { font-size: 24px; color: #1e293b; margin-bottom: 8px; }
+    p  { font-size: 14px; color: #64748b; line-height: 1.7; margin-bottom: 24px; }
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+    .info-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 14px 12px;
+    }
+    .info-item .label { font-size: 11px; color: #94a3b8; margin-bottom: 4px; }
+    .info-item .value { font-size: 14px; font-weight: 600; color: #334155; }
+    .status {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 13px;
+      color: #16a34a;
+      font-weight: 500;
+    }
+    .dot {
+      width: 8px; height: 8px;
+      background: #22c55e;
+      border-radius: 50%;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .3; }
+    }
+    .footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">GitHub 版本控制驗證</div>
+    <h1>愛愛院子系統模板</h1>
+    <p>這是一個純 HTML 示範頁面，<br>用來驗證 Git → GitHub 推送流程正常運作。</p>
+
+    <div class="info-grid">
+      <div class="info-item">
+        <div class="label">版本</div>
+        <div class="value">v1.0.0</div>
+      </div>
+      <div class="info-item">
+        <div class="label">Repository</div>
+        <div class="value">RP01</div>
+      </div>
+      <div class="info-item">
+        <div class="label">技術棧</div>
+        <div class="value">Vue 3 + Vite</div>
+      </div>
+      <div class="info-item">
+        <div class="label">資料庫</div>
+        <div class="value">Supabase</div>
+      </div>
+    </div>
+
+    <div class="status">
+      <div class="dot"></div>
+      版本控制運作正常
+    </div>
+
+    <div class="footer">mis7-Darren / RP01 · 愛愛院資訊室</div>
+  </div>
+</body>
+</html>
